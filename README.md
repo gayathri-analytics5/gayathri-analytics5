@@ -61,7 +61,7 @@ I'm passionate about understanding business problems, analyzing data, creating m
 
 - [LinkedIn](https://www.linkedin.com/in/vundavalli-gayathri-802444378)
 - [GitHub](https://github.com/gayathri-analytics5)
-- Portfolio: Coming Soon
+- [View My Portfolio](https://gayathri-analytics5.github.io)
 
 ---
 
